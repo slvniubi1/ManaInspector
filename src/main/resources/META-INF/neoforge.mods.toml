@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="mana_inspector"
-version="1.0.0"
+version="1.1.0"
 displayName="Mana Inspector"
 authors="slvniubi1"
 description='''A small client-side HUD addon for Botania that shows a mana pool's current mana, capacity, percentage, and bar.'''
